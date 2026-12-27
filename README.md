@@ -1,5 +1,7 @@
 # Sweet Bonanza
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Sweet-Bonanza/)**
+
 A sweet-themed match-3 puzzle game built in Unity. Players swipe candies on a grid board to line up matches, trigger chain reactions and special bombs, and play against a bet/credit system with a money multiplier.
 
 ## Gameplay / Features
